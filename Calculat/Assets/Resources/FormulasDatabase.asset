@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6406f585789964d45bb0e29f26e60a64, type: 3}
+  m_Name: FormulasDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::FormulasDatabaseSO
+  formulas:
+  - title: "\u0421\u0438\u043B\u0430 \u0442\u044F\u0436\u0435\u0441\u0442\u0438"
+    displayText: "F = m \xB7 g"
+    calculationType: 0
+    inputDescriptions:
+    - "\u041C\u0430\u0441\u0441\u0430 (\u043A\u0433)"
+  - title: "\u041F\u043E\u0442\u0435\u043D\u0446\u0438\u0430\u043B\u044C\u043D\u0430\u044F \u044D\u043D\u0435\u0440\u0433\u0438\u044F"
+    displayText: "E<sub>p</sub> = m \xB7 g \xB7 h"
+    calculationType: 1
+    inputDescriptions:
+    - "\u041C\u0430\u0441\u0441\u0430 (\u043A\u0433)"
+    - "\u0412\u044B\u0441\u043E\u0442\u0430 (\u043C)"
+  - title: "\u041A\u0438\u043D\u0435\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F \u044D\u043D\u0435\u0440\u0433\u0438\u044F"
+    displayText: "E<sub>k</sub> = (m \xB7 v<sup>2</sup>) / 2"
+    calculationType: 2
+    inputDescriptions:
+    - "\u041C\u0430\u0441\u0441\u0430 (\u043A\u0433)"
+    - "\u0421\u043A\u043E\u0440\u043E\u0441\u0442\u044C (\u043C/\u0441)"
+  - title: "\u0414\u0430\u0432\u043B\u0435\u043D\u0438\u0435"
+    displayText: P = F / S
+    calculationType: 3
+    inputDescriptions:
+    - "\u0421\u0438\u043B\u0430 (\u041D)"
+    - "\u041F\u043B\u043E\u0449\u0430\u0434\u044C (\u043C\xB2)"
+  - title: "\u041F\u043B\u043E\u0442\u043D\u043E\u0441\u0442\u044C"
+    displayText: "\u03C1 = m / V"
+    calculationType: 4
+    inputDescriptions:
+    - "\u041C\u0430\u0441\u0441\u0430 (\u043A\u0433)"
+    - "\u041E\u0431\u044A\u0451\u043C (\u043C\xB3)"
